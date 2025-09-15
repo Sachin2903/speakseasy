@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speakeasy.co - Master Foreign Languages</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/speaks_logo.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/speaks_logo.png">
+    <link rel="apple-touch-icon" href="/speaks_logo.png">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <div class="text-2xl font-bold text-indigo-600">🗣️ Speakeasy.co</div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#languages" class="text-gray-700 hover:text-indigo-600 font-medium">Languages</a>
+                    <a href="#about" class="text-gray-700 hover:text-indigo-600 font-medium">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-indigo-600 font-medium">Contact</a>
+                </nav>
+                <button onclick="scrollToContact()"
+                    class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition-colors font-medium">
+                    Join Now
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">
+                Learn Foreign Languages with
+                <span class="text-yellow-300">Speakeasy.co</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-indigo-100 max-w-3xl mx-auto">
+                Master French, German, Japanese, Spanish with our expert instructors.
+                Perfect for College Students looking to enhance their Career prospects.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button onclick="scrollToContact()"
+                    class="bg-yellow-400 text-indigo-900 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-300 transition-colors pulse-animation">
+                    JOIN NEXT BATCH
+                </button>
+                <a href="https://wa.me/919557914389"
+                    class="border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-indigo-600 transition-colors">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section id="languages" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Choose Your Language</h2>
+                <p class="text-xl text-gray-600">Master any of these popular languages with our expert instructors</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- French -->
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-xl card-hover cursor-pointer">
+                    <div class="text-6xl mb-4 text-center">🇫🇷</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">French</h3>
+                    <p class="text-gray-600 text-center mb-4">Master the language of love and diplomacy</p>
+                    <div class="text-center">
+                        <span class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-medium">Beginner to
+                            Advanced</span>
+                    </div>
+                </div>
+
+                <!-- German -->
+                <div class="bg-gradient-to-br from-red-50 to-red-100 p-8 rounded-xl card-hover cursor-pointer">
+                    <div class="text-6xl mb-4 text-center">🇩🇪</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">German</h3>
+                    <p class="text-gray-600 text-center mb-4">Open doors to Europe's economic powerhouse</p>
+                    <div class="text-center">
+                        <span class="bg-red-600 text-white px-4 py-2 rounded-full text-sm font-medium">Beginner to
+                            Advanced</span>
+                    </div>
+                </div>
+
+                <!-- Japanese -->
+                <div class="bg-gradient-to-br from-pink-50 to-pink-100 p-8 rounded-xl card-hover cursor-pointer">
+                    <div class="text-6xl mb-4 text-center">🇯🇵</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">Japanese</h3>
+                    <p class="text-gray-600 text-center mb-4">Dive into Japan's rich culture and technology</p>
+                    <div class="text-center">
+                        <span class="bg-pink-600 text-white px-4 py-2 rounded-full text-sm font-medium">Beginner to
+                            Advanced</span>
+                    </div>
+                </div>
+
+                <!-- Spanish -->
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-8 rounded-xl card-hover cursor-pointer">
+                    <div class="text-6xl mb-4 text-center">🇪🇸</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">Spanish</h3>
+                    <p class="text-gray-600 text-center mb-4">Connect with 500+ million Spanish speakers</p>
+                    <div class="text-center">
+                        <span class="bg-orange-600 text-white px-4 py-2 rounded-full text-sm font-medium">Beginner to
+                            Advanced</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">About Us</h2>
+                <div class="max-w-4xl mx-auto">
+                    <p class="text-xl text-gray-700 leading-relaxed mb-8">
+                        At Speakeasy.co, we believe language is more than just words – it's a bridge to new
+                        opportunities, cultures, and connections. For the past four years, we've been dedicated to
+                        helping students, professionals, and enthusiasts master foreign languages with confidence and
+                        ease.
+                    </p>
+                    <p class="text-xl text-gray-700 leading-relaxed mb-8">
+                        Our expert instructors, immersive learning methods, and personalized approach have empowered
+                        hundreds of learners to achieve fluency, whether for career growth, higher education, travel, or
+                        personal enrichment. From the first "hello" to complex conversations, we guide you every step of
+                        the way.
+                    </p>
+                    <p class="text-xl text-indigo-600 font-semibold">
+                        With Speakeasy.co, you're not just learning a language – you're unlocking the world.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="grid md:grid-cols-4 gap-8 mb-16">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">4+</div>
+                    <div class="text-gray-600 font-medium">Years of Excellence</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">500+</div>
+                    <div class="text-gray-600 font-medium">Students Taught</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">4</div>
+                    <div class="text-gray-600 font-medium">Languages Offered</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">95%</div>
+                    <div class="text-gray-600 font-medium">Success Rate</div>
+                </div>
+            </div>
+
+            <!-- Why Choose Us -->
+            <div class="text-center mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-4">Why College Students Choose Speakeasy</h3>
+                <p class="text-lg text-gray-600">Boost your career prospects with our proven language learning approach
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-4xl mb-4">🎓</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Career-Focused</h3>
+                    <p class="text-gray-600">Our curriculum is designed specifically for college students looking to
+                        enhance their career prospects in the global job market.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-4xl mb-4">👨‍🏫</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Expert Instructors</h3>
+                    <p class="text-gray-600">Learn from native speakers and certified language professionals with years
+                        of teaching experience.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="text-4xl mb-4">⏰</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Flexible Schedule</h3>
+                    <p class="text-gray-600">Classes designed around college schedules with evening and weekend options
+                        available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-indigo-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Start Your Language Journey?</h2>
+            <p class="text-xl mb-8 text-indigo-100">Join thousands of college students who have already enhanced their
+                career prospects with Speakeasy.co</p>
+            <button onclick="scrollToContact()"
+                class="bg-yellow-400 text-indigo-900 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-300 transition-colors pulse-animation">
+                JOIN NEXT BATCH
+            </button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Get Started Today</h2>
+                <p class="text-xl text-gray-600">Contact us to join the next batch or learn more about our programs</p>
+            </div>
+
+            <div class="bg-gray-50 p-8 rounded-xl">
+                <!-- <form class="space-y-6" onsubmit="handleSubmit(event)">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" required
+                                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Language Interest</label>
+                        <select required
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                            <option value="">Select a language</option>
+                            <option value="french">French</option>
+                            <option value="german">German</option>
+                            <option value="japanese">Japanese</option>
+                            <option value="spanish">Spanish</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Current Level</label>
+                        <select required
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+                            <option value="">Select your level</option>
+                            <option value="beginner">Complete Beginner</option>
+                            <option value="elementary">Elementary</option>
+                            <option value="intermediate">Intermediate</option>
+                            <option value="advanced">Advanced</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Message (Optional)</label>
+                        <textarea rows="4"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500"
+                            placeholder="Tell us about your goals or any questions you have..."></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-indigo-600 text-white py-4 rounded-lg text-lg font-semibold hover:bg-indigo-700 transition-colors">
+                        Send Message & Join Next Batch
+                    </button>
+                </form> -->
+
+                <div class=" text-center">
+                    <p class="text-gray-600 mb-4">Or reach out directly:</p>
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <p class="text-indigo-600 hover:text-indigo-700 font-medium">📧
+                           connect@thespeakeasy.co.in</p>
+                        <p class="text-indigo-600 hover:text-indigo-700 font-medium">📞 +91 9557914389</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="text-2xl font-bold mb-4">🗣️ Speakeasy.co</div>
+                <p class="text-gray-400 mb-6">Empowering college students with language skills for global careers</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Terms of Service</a>
+                    <a href="https://wa.me/919557914389" target="_blank"
+                        class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                </div>
+                <p class="text-gray-500 mt-6">&copy; 2024 Speakeasy.co. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        function handleSubmit(event) {
+            event.preventDefault();
+
+            // Get form data
+            const formData = new FormData(event.target);
+            const name = formData.get('name') || event.target.querySelector('input[type="text"]').value;
+            const email = formData.get('email') || event.target.querySelector('input[type="email"]').value;
+            const language = event.target.querySelector('select').value;
+            const level = event.target.querySelectorAll('select')[1].value;
+
+            // Show success message
+            const button = event.target.querySelector('button[type="submit"]');
+            const originalText = button.textContent;
+            button.textContent = 'Message Sent! We\'ll contact you soon.';
+            button.style.backgroundColor = '#10b981';
+
+            // Reset form after 3 seconds
+            setTimeout(() => {
+                event.target.reset();
+                button.textContent = originalText;
+                button.style.backgroundColor = '';
+            }, 3000);
+
+            // In a real application, you would send this data to your server
+            console.log('Form submitted:', { name, email, language, level });
+        }
+
+        // Add smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+    <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'97d66e4701b049a6',t:'MTc1NzU4NjAwOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
+</body>
+
+</html>
